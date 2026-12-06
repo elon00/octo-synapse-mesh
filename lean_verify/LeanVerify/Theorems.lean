@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms octo_synapse_mesh_reentrancy_blocked
+#print axioms octo_synapse_mesh_underpaid_rejected
+#print axioms octo_synapse_mesh_zero_owner_rejected
+#print axioms octo_synapse_mesh_mint_preserves_cap
+#print axioms octo_synapse_mesh_mint_conserves_supply_diff
+end LeanVerify
